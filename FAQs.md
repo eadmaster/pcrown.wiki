@@ -16,12 +16,11 @@ Most bugs related to text dialogs were already reported and are known.
 
 ## When next release? 
 
-Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
+Upcoming releases timing depends on my free time and incoming code contributions, so don't expect any regular release schedule.
 
 ## When v1.0?
 
 There is no guarantee this will be finished by me. Even if i discontinue working on this for a long time, being a GPL-licensed project, anyone is free to pick up from were i left and make their own improvements, no need to ask for permission.
-
 
 ## I want to make a translation for another language, or inject my own English script
 
