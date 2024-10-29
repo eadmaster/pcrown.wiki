@@ -27,7 +27,7 @@ There is no guarantee this will be finished by me. Even if i discontinue working
 
 1. fork this repository, and update its description
 2. edit the txt files in the [events folder](https://github.com/eadmaster/pcrown/tree/master/script/eng/events), [items.txt](https://github.com/eadmaster/pcrown/blob/master/script/eng/items.txt) and [names.txt](https://github.com/eadmaster/pcrown/blob/master/script/eng/names.txt), preserving the Shift-JIS encoding and all the tags. 
-  - option: if you intend to translate directly from the japanese script, copy all the files from [here](https://github.com/eadmaster/pcrown/tree/master/script/jap) to [here](https://github.com/eadmaster/pcrown/tree/master/script/eng), before starting replacing any text
+   - option: if you intend to translate from the original Japanese script, copy all the files from [here](https://github.com/eadmaster/pcrown/tree/master/script/jap) to [here](https://github.com/eadmaster/pcrown/tree/master/script/eng), before starting to replace any text
 3. run [this script](https://github.com/eadmaster/pcrown/blob/master/src/buildcd/_build_patch.sh) to generate the patch, after [installing all the dependencies](https://github.com/eadmaster/pcrown/blob/master/src/buildcd/_install_prereq.sh).
 3. share back your work with others under the GPL-2.0 license (no license change is allowed).
 
