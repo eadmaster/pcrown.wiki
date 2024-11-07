@@ -26,3 +26,7 @@ There is no guarantee this will be finished by me. Even if i discontinue working
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
 
+## Who is the translator of the script?
+
+Current script is still based on the old 2014 SamIAm translation. Some missing lines were added by [MiYakuGaming](https://github.com/MiYakuGaming/).
+If you want to point out translation errors or propose a new translated script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
