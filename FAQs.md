@@ -28,5 +28,5 @@ Ask some of your friends with these skills to take a look at the [open issues](h
 
 ## Who is the translator of the script?
 
-Current script is still based on the old 2014 SamIAm translation. Some missing lines were added by [MiYakuGaming](https://github.com/MiYakuGaming/).
-If you want to point out translation errors or propose a new translated script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
+Current script is still based on the old 2014 SamIAm translation. Some missing lines were added by [MiYakuGaming](https://github.com/MiYakuGaming/), trying to keep consistency with the original script.
+If you want to point out translation errors or propose a new script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
