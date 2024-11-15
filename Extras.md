@@ -11,8 +11,7 @@
 
 # Savegames
 
- - Full savegame by [ReyVGM](https://segaxtreme.net/threads/game-saves-collect-project.24064/post-173731) (All Books available. Saved at the last possible place for each Book):
-   - [PrincessCrown.zip](https://github.com/user-attachments/files/17762310/PrincessCrown.zip)
+ - Full savegame by [ReyVGM](https://segaxtreme.net/threads/game-saves-collect-project.24064/post-173731) (All Books available. Saved at the last possible place for each Book): [PrincessCrown.zip](https://github.com/user-attachments/files/17762310/PrincessCrown.zip)
    - converted Retroarch/Mednafen save: [Princess Crown (Japan) (1M) (English).bkr.zip](https://github.com/user-attachments/files/17762707/Princess.Crown.Japan.1M.English.bkr.zip)
 
 
@@ -20,4 +19,4 @@
 # Cheats
 
  - [GameHacking page](https://gamehacking.org/game/82479)
-   - converted Retroarch native cheats (better compatibility with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht.zip](https://github.com/user-attachments/files/17761951/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
+   - converted Retroarch native cheats (compatibile with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht.zip](https://github.com/user-attachments/files/17761951/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
