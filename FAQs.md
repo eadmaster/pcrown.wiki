@@ -22,11 +22,22 @@ Upcoming releases timing depends on my free time and incoming code contributions
 
 There is no guarantee this will be finished by me. Even if i discontinue working on this for a long time, being a GPL-licensed project, anyone is free to pick up from were i left and make their own improvements, no need to ask for permission.
 
-## I want to help, but i have 0 coding and hacking skills
+## I want to help, but i have no coding and hacking skills
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
+
+Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play some of the late scenarios still untested (from the 3rd book onward). Report game-breaking bugs if you find it.
 
 ## Who is the translator of the script?
 
 Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me for the sake of consistency and readability.
 If you want to point out translation errors or propose a new script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
+
+Tip: you can use Github builtin search engine to look for specific lines or words. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
+
+
+## How do i convert the patched iso back to bin format?
+
+use CDMage -> [guide here](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
+
+
