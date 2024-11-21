@@ -33,8 +33,6 @@ Since this is a long of game, playtesting can also be useful. Take the savegame 
 Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me for the sake of consistency and readability.
 If you want to point out translation errors or propose a new script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
 
-Tip: you can use Github builtin search engine to look for specific lines or words. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
-
 
 ## How do i convert the patched iso back to bin format?
 
