@@ -8,8 +8,9 @@
 
  - [Anoop's Princess Crown Translation](http://web.archive.org/web/20080420090252/http://www.andriasang.com/princesscrown/index.html)
  - [GameFAQs page](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs)
+ - [Hardcore Gaming 101 page](http://www.hardcoregaming101.net/princess-crown/)
  - [Namuwiki page](https://en.namu.wiki/w/%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4%20%ED%81%AC%EB%9D%BC%EC%9A%B4)
-
+ 
 
 # Savegames
 
