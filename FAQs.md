@@ -36,6 +36,8 @@ If you want to point out translation errors or propose a new script feel free to
 
 ## How do i convert the patched iso back to bin format?
 
-use CDMage -> [guide here](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
+use CDMage:
+ - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
+ - convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
 
 
