@@ -2,6 +2,7 @@
 # Goodies
 
 - [Sega Retro page with official art, cover, manual, and more](https://segaretro.org/Princess_Crown)
+- WANTED: high-res scans of the manual and the [guide book](https://segaretro.org/Princess_Crown_Bouken_Guide_Book) for translation
 
 
 # Guides and FAQs
