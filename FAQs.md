@@ -13,7 +13,7 @@ not top priority atm, feel free to fork the project and start working on it if y
 
 ## Found a bug?
 
-Please report game-breaking bugs (like soft-locks) while providing a savegame and instructions to reproduce.
+Please report **game-breaking** bugs (like soft-locks) while providing a savegame and instructions to reproduce.
 Most bugs related to text dialogs were already reported and are known.
 
 
@@ -48,7 +48,8 @@ If you want to point out translation errors or propose a new script feel free to
 
 ## How do i convert the patched iso/bin to another format?
 
-use CDMage:
+use **CDMage**:
+
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
  - Iso->Bin: convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
 
@@ -63,8 +64,8 @@ If playing with an emulator you may have to copy/rename the savegame to switch (
 
 Various possible reasons:
 
- - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash (like Retroarch does): `filesys.fname_sav %f.%x`
- - loading an old savestate also can lead to save data loss, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid memory inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
+ - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash from all saves (like Retroarch does): `filesys.fname_sav %f.%x` (still need to rename the save one time after that)
+ - Loading an old savestate can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid memory inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
 General tip: always do a **manual** backup of your **latest** save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
