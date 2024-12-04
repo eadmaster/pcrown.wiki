@@ -5,28 +5,40 @@
 
 There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/satcode/patch.s), but needs time to be integrated and tested, not top priority atm.
 
+
 ## PSP port?
 
-not top priority atm.
+not top priority atm, feel free to fork the project and start working on it if you want.
+
 
 ## Found a bug?
 
 Please report game-breaking bugs (like soft-locks) while providing a savegame and instructions to reproduce.
 Most bugs related to text dialogs were already reported and are known.
 
+
 ## When next release? 
 
 Upcoming releases timing depends on my free time and incoming code contributions, so don't expect any regular release schedule.
 
+
 ## When v1.0?
 
 There is no guarantee this will be finished by me. Even if i discontinue working on this for a long time, being a GPL-licensed project, anyone is free to pick up from were i left and make their own improvements, no need to ask for permission.
+
+
+## Should I wait for v1.0 to play the game?
+
+It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
+If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
+
 
 ## I want to help, but i have no coding and hacking skills
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
 
 Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play some of the late scenarios still untested (from the 3rd book onward). Report game-breaking bugs if you find it.
+
 
 ## Who is the translator of the script?
 
@@ -39,5 +51,27 @@ If you want to point out translation errors or propose a new script feel free to
 use CDMage:
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
  - convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
+
+
+## The game freezes at point X and i don't want to wait for a fix to proceed
+
+Use the original Japanese version to pass that point, then save at the nearest inn, and switch back to the English version.
+If playing with an emulator you may have to copy/rename the savegame to switch (do not use savestates for that).
+
+
+## I lost my save!
+
+Various possible reasons:
+
+ - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash from the filename (like Retroarch does): `filesys.fname_sav %f.%x`
+ - loading an old savestate also can lead to save data loss, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid memory inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
+
+General tips: always do a **manual** backup of your **latest** save **after** each gaming session in a **separate** location of the emualtor save folder (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+
+
+## I'm lost, I don't know how to proceed in the game
+
+Maybe you missed some required step. Check out [some guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs).
+
 
 
