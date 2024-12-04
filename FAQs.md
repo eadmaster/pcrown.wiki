@@ -46,7 +46,7 @@ Current script is still based on the old 2014 SamIAm translation. Some missing l
 If you want to point out translation errors or propose a new script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
 
 
-## How do i convert the patched iso back to bin format?
+## How do i convert the patched iso/bin to another format?
 
 use CDMage:
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
@@ -55,7 +55,7 @@ use CDMage:
 
 ## The game freezes at point X and i don't want to wait for a fix to proceed
 
-Use the original Japanese version to pass that point, then save at the nearest inn, and switch back to the English version.
+Use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 If playing with an emulator you may have to copy/rename the savegame to switch (do not use savestates for that).
 
 
@@ -63,7 +63,7 @@ If playing with an emulator you may have to copy/rename the savegame to switch (
 
 Various possible reasons:
 
- - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash from the filename (like Retroarch does): `filesys.fname_sav %f.%x`
+ - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash (like Retroarch does): `filesys.fname_sav %f.%x`
  - loading an old savestate also can lead to save data loss, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid memory inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
 General tips: always do a **manual** backup of your **latest** save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
@@ -71,7 +71,7 @@ General tips: always do a **manual** backup of your **latest** save **after** ea
 
 ## I'm lost, I don't know how to proceed in the game
 
-Maybe you missed some required step. Check out [some guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs).
+Maybe you missed some required step. Check out [some online guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs).
 
 
 
