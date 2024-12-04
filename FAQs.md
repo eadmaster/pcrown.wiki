@@ -50,7 +50,7 @@ If you want to point out translation errors or propose a new script feel free to
 
 use CDMage:
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
- - convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
+ - Iso->Bin: convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
 
 
 ## The game freezes at point X and i don't want to wait for a fix to proceed
@@ -66,7 +66,7 @@ Various possible reasons:
  - **Mednafen** saves by default have an hash of the CD data track in their filename. Need to rename the old save to match the new hash after a patch update. Alternatively, you can change [this setting in mednafen.cfg](https://mednafen.github.io/documentation/#filesys.fname_sav) to remove the hash (like Retroarch does): `filesys.fname_sav %f.%x`
  - loading an old savestate also can lead to save data loss, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid memory inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
-General tips: always do a **manual** backup of your **latest** save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+General tip: always do a **manual** backup of your **latest** save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
 ## I'm lost, I don't know how to proceed in the game
