@@ -7,13 +7,15 @@ There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/sa
 
 ## PSP port?
 
-not top priority atm, feel free to fork the project and start working on it if you want.
+Not top priority, feel free to fork the project and start working on it if you want.
 
 
 ## Found a bug?
 
-Please report **game-breaking** bugs (like soft-locks) while providing a savegame and instructions to reproduce.
+Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce.
 Most bugs related to text dialogs were already reported and are known.
+
+Obvious script errors can also be fixed easily when reported.
 
 
 ## When next release? 
@@ -73,5 +75,5 @@ General tip: always do a **manual** backup of your **latest** save **after** eac
 
 Maybe you missed some required step. Check out [some online guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs).
 
-
+[This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
