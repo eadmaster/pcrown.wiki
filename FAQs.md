@@ -38,7 +38,7 @@ If are willing to compromise a bit, you may enjoy the game as it is today with a
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
 
-Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play some of the late scenarios still untested (from the 3rd book onward). Report game-breaking bugs if you find it.
+Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play some of the late scenarios still untested (from the 3rd book onward).
 
 
 ## Who is the translator of the script?
@@ -73,7 +73,7 @@ General tip: always do a **manual** backup of your **latest** save **after** eac
 
 ## I'm lost, I don't know how to proceed in the game
 
-Maybe you missed some required step. Check out [some online guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs).
+Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or video playthrough.
 
 [This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
