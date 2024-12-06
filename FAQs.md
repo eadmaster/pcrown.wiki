@@ -12,7 +12,7 @@ Not top priority, feel free to fork the project and start working on it if you w
 
 ## Found a bug?
 
-Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
+Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug).
 Most bugs related to text dialogs were already reported and are known.
 
 Obvious script errors/typos can also be fixed easily when reported.
