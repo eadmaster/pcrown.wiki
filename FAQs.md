@@ -12,10 +12,10 @@ Not top priority, feel free to fork the project and start working on it if you w
 
 ## Found a bug?
 
-Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce.
+Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+is%3Aopen+label%3Abug).
 Most bugs related to text dialogs were already reported and are known.
 
-Obvious script errors can also be fixed easily when reported.
+Obvious script errors/typos can also be fixed easily when reported.
 
 
 ## When next release? 
@@ -49,7 +49,7 @@ If you want to point out translation errors or propose a new script feel free to
 
 ## How do i convert the patched iso/bin to another format?
 
-use **CDMage**:
+use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
  - Iso->Bin: convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
@@ -58,7 +58,7 @@ use **CDMage**:
 ## The game freezes at point X and i don't want to wait for a fix to proceed
 
 Use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
-If playing with an emulator you may have to copy/rename the savegame to switch (do not use savestates for that).
+If playing with an emulator you may have to copy/rename the savegame to switch.
 
 
 ## I lost my game progress!
@@ -68,7 +68,7 @@ Various possible reasons:
  - **Mednafen** saves by default have an hash of the CD data track in their filename (e.g. `Princess Crown (Japan) (1M) (English).6f4c17d6ed5d80bec7f55dcb742520be.bkr`). Need to rename the old save to match the new hash **after a patch update**.
  - Loading an **old savestate** can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
-General tip: always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running.  Use the **last modification date** to identify the correct save file. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+General tips: always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running.  Use the **last modification date** to identify the correct save file. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
 ## I'm lost, I don't know how to proceed in the game
