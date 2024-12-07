@@ -33,6 +33,11 @@ There is no guarantee this will be finished by me. Even if i discontinue working
 It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
 If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
 
+Also keep in mind that version numbers are a bit arbitrary, and things like this _can_ happen:
+
+![programmerhumor-io-programming-memes-1abb8400b7c8da7-1024x492-40](https://github.com/user-attachments/assets/40d0b624-bdbf-441c-8fd8-2d82366ff8a7)
+
+
 
 ## I want to help, but i have no coding and hacking skills
 
