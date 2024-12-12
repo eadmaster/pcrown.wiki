@@ -38,7 +38,6 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 ![programmerhumor-io-programming-memes-1abb8400b7c8da7-1024x492-40](https://github.com/user-attachments/assets/40d0b624-bdbf-441c-8fd8-2d82366ff8a7)
 
 
-
 ## I want to help, but i have no coding and hacking skills
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
@@ -49,7 +48,6 @@ Since this is a long of game, playtesting can also be useful. Take the savegame 
 ## Who is the translator of the script?
 
 Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me for the sake of consistency and readability.
-If you want to point out translation errors or propose a new script feel free to [contact me](https://github.com/eadmaster/pcrown#contributions).
 
 
 ## How do i convert the patched iso/bin to another format?
@@ -64,6 +62,8 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
 Use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 If playing with an emulator you may have to copy/rename the savegame to switch.
+
+Using savestates with emulators can also be a cause. Before switching to the Japanese version, simply try to restart the emulator and proceed without using any savestate.
 
 
 ## I lost my game progress!
