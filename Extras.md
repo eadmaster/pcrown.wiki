@@ -2,7 +2,6 @@
 # Goodies
 
 - [Sega Retro page with official art, cover, manual, and more](https://segaretro.org/Princess_Crown)
-  - WANTED: high-res scans of the manual and the [guide book](https://segaretro.org/Princess_Crown_Bouken_Guide_Book) for translation
 - [PSP Extra Booklet](https://archive.org/details/princess-crown-extra-booklet)
 - [Fanart](https://www.zerochan.net/Princess+Crown)
 
@@ -24,4 +23,4 @@
 # Cheats
 
  - [GameHacking page](https://gamehacking.org/game/82479)
-   - converted Retroarch native cheats (compatibile with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht.zip](https://github.com/user-attachments/files/17761951/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
+   - converted Retroarch native cheats (compatible with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht.zip](https://github.com/user-attachments/files/17761951/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
