@@ -58,7 +58,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
  - Iso->Bin: convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
 
 
-## The game freezes at point X and i don't want to wait for a fix to proceed
+## The game freezes at point X
 
 1. make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) (compare the release date vs track 1 file modification date)
 
