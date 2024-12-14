@@ -1,6 +1,6 @@
 
 
-## use a VWF (Variable Width Font)?
+## Use a VWF (Variable Width Font)?
 
 There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/satcode/patch.s), but needs time to be integrated and tested, not top priority atm.
 
@@ -42,7 +42,7 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
 
-Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play some of the late scenarios still untested (from the 3rd book onward).
+Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play one of the late scenarios still untested (from the 3rd book onward).
 
 
 ## Who is the translator of the script?
@@ -60,10 +60,11 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
 ## The game freezes at point X and i don't want to wait for a fix to proceed
 
-Use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
-If playing with an emulator you may have to copy/rename the savegame to switch.
+1. make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) (compare the release date vs track 1 file modification date)
 
-Using savestates with emulators can also be a cause. Before switching to the Japanese version, simply try to restart the emulator and proceed without using any savestate.
+2. if using an emulator, try restarting and proceed **without using any savestate**
+
+3. use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 
 
 ## I lost my game progress!
