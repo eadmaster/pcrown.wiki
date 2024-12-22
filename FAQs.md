@@ -9,6 +9,8 @@ There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/sa
 
 Not top priority, feel free to fork the project and start working on it if you want.
 
+Check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
+
 
 ## Found a bug?
 
