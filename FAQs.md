@@ -22,7 +22,7 @@ Obvious script errors/typos can also be fixed easily when reported.
 
 ## When next release? 
 
-Upcoming releases timing depends on my free time and incoming code contributions, so don't expect any regular release schedule.
+Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
 
 
 ## When v1.0?
@@ -62,11 +62,13 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
 ## The game freezes at point X
 
-1. make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) (compare the release date vs track 1 file modification date)
+- make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) (compare the release date vs track 1 file modification date)
 
-2. if using an emulator, try restarting and proceed **without using any savestate**
+- if using an emulator, try restarting and proceed **without using any savestate**.
 
-3. use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
+- if using cheats, try disabling all of them and restart the emulator.
+
+- if everything fails, use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 
 
 ## I lost my game progress!
