@@ -16,21 +16,22 @@
 | *.MPB        | More tile map data. 2 bytes map data per tile?                                                                                          |
 | *.CLB        | Color Palette. Each entry is 2 bytes, rgb 555, highest bit is unused.                                                                   |
 
-# Important files
+# Files reference
 
 | Filename     | Description                                                                                                                             |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | 0.BIN        | Main Program. Pretty much anything related to the main part of the game including game events, text rendering, etc. is handled here.    |
 | KANJI.BIN    | Main font for dialogue, etc. 12x12 tiles. See [issue](https://github.com/eadmaster/pcrown/issues/3                                                                                                )|
 | OPENING0.EVN | Opening events before starting the game. EVN Format                                                                                     |
-| COCKPIT.CHB | Save Menu Tile data See [issue](https://github.com/eadmaster/pcrown/issues/90)
-|
-| OP_EDOW.EVN  | Edward's opening. EVN Format                                                                                                            |
-| OP_GRAD0.EVN | Gradriel's opening. EVN Format                                                                                                          |
-| OP_HIND.EVN  |                                                                                                                                         |
-| OP_PORT.EVN  | Portgus's opening. EVN Format                                                                                                           |
-| OP_PURO.EVN  | Proserpina's opening. EVN Format                                                                                                        |
-| SDDRVS.TSK   | Sound Driver(68K code)                                                                                                                  |
+| COCKPIT.CHB | Save Menu Tile data See [issue](https://github.com/eadmaster/pcrown/issues/90) |
+| OP_GRAD0.EVN | Gradriel's opening. EVN Format |
+| 000_06_0.EVN | couryard battle, bedroom |
+| 000_01_0.EVN | Valenadine Castle, 1st floor |
+| OP_EDOW.EVN  | Edward's opening. EVN Format  |
+| OP_PURO.EVN  | Proserpina's opening. EVN Format |
+| OP_PORT.EVN  | Portgus's opening. EVN Format |
+| OP_HIND.EVN  |    |
+| SDDRVS.TSK   | Sound Driver(68K code) |
 | SELECT.EVN   | Book Selection area when you start a game. EVN Format                                                                                   |
 | SOUNDDAT.BIN | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects.                  |
 
