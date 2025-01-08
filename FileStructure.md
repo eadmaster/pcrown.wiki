@@ -21,12 +21,12 @@
 | Filename     | Description                                                                                                                             |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | `0.BIN`        | Main Program. Pretty much anything related to the main part of the game including game events, text rendering, etc. is handled here. It is loaded from the disk only once when the game is booted, so when using savestates you may be loading an older version.   |
-| `KANJI.BIN`    | Main font for dialogue, etc. 12x12 tiles. See [issue](https://github.com/eadmaster/pcrown/issues/3                                                                                                )|
-| `OPENING0.EVN` | Opening events before starting the game.          |
+| `KANJI.BIN`    | Main font for dialogue, etc. 12x12 tiles. See [related issue](https://github.com/eadmaster/pcrown/issues/3                                                                                                )|
+| `OPENING0.EVN` | Opening cutscene before starting the game.          |
 | `SELECT.EVN`   | Book Selection area when you start a game.             |
-| `COCKPIT.CHB` | Save Menu Tile data. See [issue](https://github.com/eadmaster/pcrown/issues/90) |
+| `COCKPIT.CHB` | Save Menu Tile data. See [related issue](https://github.com/eadmaster/pcrown/issues/90) |
 | `OP_GRAD0.EVN` | Gradriel's opening. |
-| `000_06_0.EVN` | Valenadine Castle, couryard battle, bedroom |
+| `000_06_0.EVN` | Valenadine Castle, courtyard battle, bedroom |
 | `000_01_0.EVN` | Valenadine Castle, 1st floor |
 | `OP_EDOW.EVN`  | Edward's opening.  |
 | `OP_PURO.EVN`  | Proserpina's opening. |
