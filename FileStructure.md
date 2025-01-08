@@ -21,7 +21,7 @@
 | Filename     | Description                                                                                                                             |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | `0.BIN`        | Main Program. Pretty much anything related to the main part of the game including game events, text rendering, etc. is handled here. It is loaded from the disk only once when the game is booted, so when using savestates you may be loading an older version.   |
-| `KANJI.BIN`    | Main font for dialogue, etc. 12x12 tiles. See [related issue](https://github.com/eadmaster/pcrown/issues/3                                                                                                )|
+| `KANJI.BIN`    | Main font for dialogue, items, etc. 12x12 tiles.  In the English-patched version the Latin alphabet is stored starting from offset `0x4380` ([related issue](https://github.com/eadmaster/pcrown/issues/3)). Confusingly, the same file is also used to store the **items names and descriptions** due to insufficient space in `0.bin` ([related issue](https://github.com/eadmaster/pcrown/issues/2)) |
 | `OPENING0.EVN` | Opening cutscene before starting the game.          |
 | `SELECT.EVN`   | Book Selection area when you start a game.             |
 | `COCKPIT.CHB` | Save Menu Tile data. See [related issue](https://github.com/eadmaster/pcrown/issues/90) |
