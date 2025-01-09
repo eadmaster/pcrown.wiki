@@ -32,6 +32,11 @@
 | `OP_PURO.EVN`  | Proserpina's opening. |
 | `OP_PORT.EVN`  | Portgus's opening. |
 | `OP_HIND.EVN`  | Last book opening. |
+| `002_0?_?.EVN` | Valenadine town |
+| `004_0?_?.EVN` | Nutsbill |
+| `012_00_?.EVN` | Goblin Market |
+| `015_0?_?.EVN` | Dorangora village |
+| `026_0?_?.EVN` | Lowgrove village |
 | `SDDRVS.TSK`   | Sound Driver(68K code) |
 | `SOUNDDAT.BIN` | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects. |
 
