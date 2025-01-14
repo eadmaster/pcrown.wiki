@@ -44,12 +44,12 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
 
-Since this is a long of game, playtesting can also be useful. Take the savegame in the [extras section](https://github.com/eadmaster/pcrown/wiki/Extras#savegames) and play one of the late scenarios still untested (from the 3rd book onward).
-
 
 ## Who is the translator of the script?
 
 Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me for the sake of consistency and readability.
+
+TIP: you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
 
 ## How do i convert the patched iso/bin to another format?
@@ -83,7 +83,7 @@ General tips: always do a **manual** backup of your latest save **after** each g
 
 ## I'm lost, I don't know how to proceed in the game
 
-Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or video playthrough.
+Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
 
 [This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
