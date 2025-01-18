@@ -7,9 +7,9 @@ There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/sa
 
 ## PSP port?
 
-Not top priority, feel free to fork the project and start working on it if you want.
+Not planned, feel free to fork the project and start working on it if you want.
 
-Check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
+Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
 
 
 ## Found a bug?
@@ -47,7 +47,7 @@ Ask some of your friends with these skills to take a look at the [open issues](h
 
 ## Who is the translator of the script?
 
-Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me for the sake of consistency and readability.
+Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
 TIP: you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
@@ -78,7 +78,12 @@ Various possible reasons:
  - **Mednafen** saves by default have an hash of the CD data track in their filename (e.g. `Princess Crown (Japan) (1M) (English).6f4c17d6ed5d80bec7f55dcb742520be.bkr`). Need to rename the old save to match the new hash **after a patch update**.
  - Loading an **old savestate** can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
-General tips: always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.). Do not backup the data **while** the emulator is running.  Use the **last modification date** to identify the correct save file. For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+General tips: 
+
+ - always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.).
+ - Do not backup the data **while** the emulator is running. 
+ - Use the **last modification date** to identify the correct save file.
+ - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
 ## I'm lost, I don't know how to proceed in the game
