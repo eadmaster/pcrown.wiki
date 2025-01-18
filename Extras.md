@@ -23,6 +23,8 @@
 # Cheats
 
  - [GameHacking page](https://gamehacking.org/game/82479)
-   - converted Retroarch native cheats (compatible with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht.zip](https://github.com/user-attachments/files/17761951/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
-   - Yabause cheat list with [in-game debug](https://web.archive.org/web/20200918203538/https://github.com/cyberwarriorx/pcrown/wiki/Debugging) enabler: [princess crown yabause cheats.yct.zip](https://github.com/user-attachments/files/18141768/princess.crown.yabause.cheats.yct.zip)
+   - converted Retroarch native cheats (compatible with most cores): [Princess.Crown.Jpn.RetroArch.Cheats.cht.zip](https://github.com/user-attachments/files/18462498/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
+   - Yabause cheat list with [debug mode](https://web.archive.org/web/20200918203538/https://github.com/cyberwarriorx/pcrown/wiki/Debugging) enabler: [princess_crown_yabause_cheats.yct.zip](https://github.com/user-attachments/files/18462510/princess_crown_yabause_cheats.yct.zip)
+
+
 
