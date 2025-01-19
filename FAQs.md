@@ -2,7 +2,7 @@
 
 ## Use a VWF (Variable Width Font)?
 
-There is [some code here](https://github.com/eadmaster/pcrown/blob/master/src/satcode/patch.s), but needs time to be integrated and tested, not top priority atm.
+Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
 
 
 ## PSP port?
