@@ -42,7 +42,7 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 
 ## I want to help, but i have no coding and hacking skills
 
-Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues) and reach me back if they can help.
+Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
 
 
 ## Who is the translator of the script?
