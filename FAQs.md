@@ -14,8 +14,7 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 
 ## Found a bug?
 
-Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug).
-Most bugs related to text dialogs were already reported and are known.
+Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug) and you are using the latest release.
 
 Obvious script errors/typos can also be fixed easily when reported.
 
@@ -62,7 +61,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
 ## The game freezes at point X
 
-- make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) (compare the release date vs track 1 file modification date)
+- make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) ([check on the title screen](https://github.com/eadmaster/pcrown/issues/96#issuecomment-2645979565)).
 
 - if using an emulator, try restarting and proceed **without using any savestate**.
 
@@ -84,7 +83,6 @@ General tips:
  - Do not backup the data **while** the emulator is running. 
  - Use the **last modification date** to identify the correct save file.
  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
-
 
 ## I'm lost, I don't know how to proceed in the game
 
