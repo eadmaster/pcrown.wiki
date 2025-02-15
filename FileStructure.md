@@ -40,7 +40,10 @@
 | `031_0?_?.EVN` | Amberstep village |
 | `039_0?_?.EVN` | Leeland village  |
 | `041-0?_?.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN` | Cado Bado village (multiple parts) |
+| `055_0?_?.EVN` | Dwarf Land |
 | `061-0?_?.EVN` | Knelt village |
+| `074-0?_?.EVN` | Sagon |
+| `081-0?_?.EVN` | Volga Town |
 | `SDDRVS.TSK`   | Sound Driver(68K code) |
 | `SOUNDDAT.BIN` | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects. |
 
