@@ -44,7 +44,7 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
 
-Playtesting a reporting bugs can also be useful.
+Playtesting and reporting bugs can also be useful.
 
 
 ## Who is the translator of the script?
