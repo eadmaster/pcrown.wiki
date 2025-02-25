@@ -28,6 +28,7 @@ Upcoming releases timing depends on my free time and incoming contributions, so 
 
 There is no guarantee this will be finished by me. Even if i discontinue working on this for a long time, being a GPL-licensed project, anyone is free to pick up from were i left and make their own improvements, no need to ask for permission.
 
+See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
 
 ## Should I wait for v1.0 to play the game?
 
@@ -43,6 +44,8 @@ Also keep in mind that version numbers are a bit arbitrary, and things like this
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
 
+Playtesting a reporting bugs can also be useful.
+
 
 ## Who is the translator of the script?
 
@@ -57,7 +60,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
  - [all tracks merged into a single bin](https://github.com/libretro/FBNeo/tree/master/src/burner/libretro#how-do-i-launch-a-neogeo-cd-game-)
  - Iso->Bin: convert only the 1st track via the ["Extract Tracks..." menu](https://segaxtreme.net/threads/converting-isos.1010/#post-7145). Then rename the `.tao` output file to `.bin`.
-
+ - Bin->Iso: you can also use a [tool like this](https://www.ps2-home.com/forum/viewtopic.php?t=548).
 
 ## The game freezes at point X
 
@@ -90,3 +93,13 @@ Maybe you missed some required step. Check out [some game guide](https://github.
 
 [This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
+
+## Which patch build should I pick?
+
+| Name | Featuring | Reccomended for... | Preview |
+|------|----------|---------------------|---------|
+| **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
+| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
+| **LT/Lite** (WIP) | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who like to figure things out by themselves with no hand-holding | [issue](https://github.com/eadmaster/pcrown/issues/100) |
+
+**NOTE: All versions share the same exact font and script.**
