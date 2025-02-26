@@ -26,24 +26,23 @@
 | `SELECT.EVN`   | Book Selection area when you start a game.             |
 | `COCKPIT.CHB` | Save Menu Tile data. See [related issue](https://github.com/eadmaster/pcrown/issues/90) |
 | `OP_GRAD0.EVN` | Gradriel's opening. |
-| `000_06_0.EVN` | Valenadine Castle, courtyard battle, bedroom |
-| `000_01_0.EVN` | Valenadine Castle, 1st floor |
+| `000_0?_0.EVN`, `VD14.*` | Valenadine Castle, Courtyard, bedroom (?=floor number) |
 | `OP_EDOW.EVN`  | Edward's opening.  |
 | `OP_PURO.EVN`  | Proserpina's opening. |
 | `OP_PORT.EVN`  | Portgus's opening. |
 | `OP_HIND.EVN`  | Last book opening. |
-| `002_0?_?.EVN` | Valenadine town |
-| `004_0?_?.EVN` | Nutsbill |
+| `002_0?_?.EVN`, `VD1T.*` | Valenadine town |
+| `004_0?_?.EVN`, `NB1T.*` | Nutsbill |
 | `012_00_?.EVN` | Goblin Market |
-| `015_0?_?.EVN` | Dorangora village |
-| `026_0?_?.EVN` | Lowgrove village |
-| `031_0?_?.EVN` | Amberstep village |
-| `039_0?_?.EVN` | Leeland village  |
-| `041-0?_?.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN` | Cado Bado village (multiple parts) |
-| `055_0?_?.EVN` | Dwarf Land |
-| `061-0?_?.EVN` | Knelt village |
+| `015_0?_?.EVN`, 156_00_0 | Dorangora |
+| `026_0?_?.EVN`, `LL1T.*` | Lowgrove |
+| `031_0?_?.EVN` | Amberstep |
+| `039_0?_?.EVN`, `RL1T.*` | Leeland  |
+| `041-0?_?.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN`, KD3T.* | Cadho Badho |
+| `055_0?_?.EVN`, `DC1T.*`  | Dwarf Land |
+| `061-0?_?.EVN` | Knelt |
 | `074-0?_?.EVN` | Sagon |
-| `081-0?_?.EVN` | Volga Town |
+| `081-0?_?.EVN`, `VG1T.*`  | Volga Town |
 | `SDDRVS.TSK`   | Sound Driver(68K code) |
 | `SOUNDDAT.BIN` | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects. |
 
