@@ -31,14 +31,14 @@
 | `OP_PURO.EVN`  | Proserpina's opening. |
 | `OP_PORT.EVN`  | Portgus's opening. |
 | `OP_HIND.EVN`  | Last book opening. |
-| `002_*.EVN`, `VD1T.*` | Valenadine town |
+| `002_*.EVN`, `VD1T.*` | Valenadine Town |
 | `004_*.EVN`, `NB1T.*` | Nutsbill |
 | `012_*.EVN` | Goblin Market |
 | `015_*.EVN` | Dorangora |
 | `026_*.EVN`, `LL1T.*` | Lowgrove |
 | `031_*.EVN` | Amberstep |
 | `039_*.EVN`, `RL1T.*` | Leeland  |
-| `041-*.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN`, `KD3T.*` | Cadho Badho |
+| `041_*.EVN`, `043_*.EVN`, `045_*.EVN`, `KD3T.*`, `YA1C.*` | Cadho Badho |
 | `055_*.EVN`, `DC1T.*`  | Dwarf Land |
 | `061_*.EVN` | Knelt |
 | `074_*.EVN` | Sagon |
