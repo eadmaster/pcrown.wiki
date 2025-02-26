@@ -31,18 +31,22 @@
 | `OP_PURO.EVN`  | Proserpina's opening. |
 | `OP_PORT.EVN`  | Portgus's opening. |
 | `OP_HIND.EVN`  | Last book opening. |
-| `002_0?_?.EVN`, `VD1T.*` | Valenadine town |
-| `004_0?_?.EVN`, `NB1T.*` | Nutsbill |
-| `012_00_?.EVN` | Goblin Market |
-| `015_0?_?.EVN`, 156_00_0 | Dorangora |
-| `026_0?_?.EVN`, `LL1T.*` | Lowgrove |
-| `031_0?_?.EVN` | Amberstep |
-| `039_0?_?.EVN`, `RL1T.*` | Leeland  |
-| `041-0?_?.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN`, KD3T.* | Cadho Badho |
-| `055_0?_?.EVN`, `DC1T.*`  | Dwarf Land |
-| `061-0?_?.EVN` | Knelt |
-| `074-0?_?.EVN` | Sagon |
-| `081-0?_?.EVN`, `VG1T.*`  | Volga Town |
+| `002_*.EVN`, `VD1T.*` | Valenadine town |
+| `004_*.EVN`, `NB1T.*` | Nutsbill |
+| `012_*.EVN` | Goblin Market |
+| `015_*.EVN`, `156_00_0` | Dorangora |
+| `026_*.EVN`, `LL1T.*` | Lowgrove |
+| `031_*.EVN` | Amberstep |
+| `039_*.EVN`, `RL1T.*` | Leeland  |
+| `041-*.EVN`, `043-0?_?.EVN`, `045-0?_?.EVN`, `KD3T.*` | Cadho Badho |
+| `055_*.EVN`, `DC1T.*`  | Dwarf Land |
+| `061_*.EVN` | Knelt |
+| `074_*.EVN` | Sagon |
+| `081_*.EVN`, `VG1T.*`  | Volga Town |
+| `156_*.EVN` | Dorangora (Proserpina) |
+| `160_*.EVN` | Cemeterith (Proserpina) |
+| `166_*.EVN` | Lowgrove (Proserpina) |
+| `171_*.EVN` | Cadho Badho (Proserpina) |
 | `SDDRVS.TSK`   | Sound Driver(68K code) |
 | `SOUNDDAT.BIN` | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects. |
 
