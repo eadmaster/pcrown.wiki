@@ -11,7 +11,9 @@
  - [Anoop's Princess Crown Translation](http://web.archive.org/web/20080420090252/http://www.andriasang.com/princesscrown/index.html) ([mirror](https://archive.org/details/orig-translation-princess-crown-eng))
  - [GameFAQs page](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs)
  - [Hardcore Gaming 101 page](http://www.hardcoregaming101.net/princess-crown/)
- - [Namuwiki page](https://en.namu.wiki/w/%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4%20%ED%81%AC%EB%9D%BC%EC%9A%B4)
+ - [Namuwiki page (Kor translated)](https://en.namu.wiki/w/%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4%20%ED%81%AC%EB%9D%BC%EC%9A%B4)
+ - [unofficial strategy guide (Jap)](http://princesscrown.riroa.com/)
+ - [Official Guidebook (Jap)](https://archive.org/details/Princess_Crown_Adventure_Guidebook/)
 
 
 # Savegames
@@ -23,8 +25,8 @@
 # Cheats
 
  - [GameHacking page](https://gamehacking.org/game/82479)
-   - converted Retroarch native cheats (compatible with most cores): [Princess.Crown.Jpn.RetroArch.Cheats.cht.zip](https://github.com/user-attachments/files/18462498/Princess.Crown.Jpn.RetroArch.Cheats.cht.zip)
-   - Yabause cheat list with [debug mode](https://web.archive.org/web/20200918203538/https://github.com/cyberwarriorx/pcrown/wiki/Debugging) enabler: [princess_crown_yabause_cheats.yct.zip](https://github.com/user-attachments/files/18462510/princess_crown_yabause_cheats.yct.zip)
-
+   - converted Retroarch native cheats (compatible with most cores): [Princess Crown (Jpn) (RetroArch Cheats).cht](https://github.com/eadmaster/pcrown/blob/master/cheats/Princess%20Crown%20(Jpn)%20(RetroArch%20Cheats).cht)
+   - Yabause cheat list: [Princess Crown (Jpn).yct](https://github.com/eadmaster/pcrown/blob/master/cheats/Princess%20Crown%20(Jpn).yct)
+ - [Debug mode usage](https://web.archive.org/web/20200918203538/https://github.com/cyberwarriorx/pcrown/wiki/Debugging)
 
 
