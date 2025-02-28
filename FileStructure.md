@@ -33,16 +33,16 @@
 | `OP_HIND.EVN`  | Last book opening. |
 | `002_*.EVN`, `VD1T.*` | Valenadine Town |
 | `004_*.EVN`, `NB1T.*` | Nutsbill |
-| `012_*.EVN` | Goblin Market |
-| `015_*.EVN` | Dorangora |
+| `012_*.EVN`, `GB1T.*` | Goblin Market |
+| `015_*.EVN`, `DR1T.*` | Dorangora |
 | `026_*.EVN`, `LL1T.*` | Lowgrove |
-| `031_*.EVN` | Amberstep |
+| `031_*.EVN`, `AT1T.*` | Amberstep |
 | `039_*.EVN`, `RL1T.*` | Leeland  |
-| `041_*.EVN`, `043_*.EVN`, `045_*.EVN`, `KD3T.*`, `YA1C.*` | Cadho Badho |
-| `055_*.EVN`, `DC1T.*`  | Dwarf Land |
-| `061_*.EVN` | Knelt |
-| `074_*.EVN` | Sagon |
-| `081_*.EVN`, `VG1T.*`  | Volga Town |
+| `041_*.EVN`, `043_*.EVN`, `045_*.EVN`, `KD?T.*`, `KDV?.*`, `YA1C.*` | Cadho Badho |
+| `055_*.EVN`, `DC1T.*` | Dwarf Land |
+| `061_*.EVN`, `NE1T.*` | Knelt |
+| `074_*.EVN`, `SG1T.*` | Sagon |
+| `081_*.EVN`, `VG1T.*` | Volga Town |
 | `156_*.EVN` | Dorangora (Proserpina) |
 | `160_*.EVN` | Cemeterith (Proserpina) |
 | `166_*.EVN` | Lowgrove (Proserpina) |
