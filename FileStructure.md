@@ -35,6 +35,7 @@
 | `004_*.EVN`, `NB1T.*` | Nutsbill |
 | `012_*.EVN`, `GB1T.*` | Goblin Market |
 | `015_*.EVN`, `DR1T.*` | Dorangora |
+| `020_*.EVN`, `SM1T.*  | Cemeteryth |
 | `026_*.EVN`, `LL1T.*` | Lowgrove |
 | `031_*.EVN`, `AT1T.*` | Amberstep |
 | `039_*.EVN`, `RL1T.*` | Leeland  |
