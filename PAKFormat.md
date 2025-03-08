@@ -14,8 +14,8 @@ The latest PAK file is loaded in RAM at address 0x272000.
 |------------|----------|-----------------------------------------------------------------------|
 | 0x00000000 | 4 bytes  | ID ascii string for file. Is either "unkn" or "OVER"                  |
 | 0x00000004 | 4 bytes  | File Size                                                             |
-| 0x00000008 | 4 bytes  | Offset to texture information structure                               |
-| 0x0000000C | 4 bytes  | Offset to sprite information structure                                |
+| 0x00000008 | 4 bytes  | Offset to [texture information structure](#texture-information-structure) |
+| 0x0000000C | 4 bytes  | Offset to [sprite information structure](#sprite-information-structure)   |
 | 0x00000010 | 4 bytes  | Offset to sprite group information structure                          |
 | 0x00000014 | 4 bytes  | Offset to unknown structure                                           |
 | 0x00000018 | 4 bytes  | Offset to unknown structure                                           |
@@ -41,7 +41,7 @@ The latest PAK file is loaded in RAM at address 0x272000.
 | 0x00000000 | 4 bytes  | Address (overwritten with the actual CHR offset when loaded in RAM)   |
 | 0x00000004 | 1 bytes  | Texture width                                                         |
 | 0x00000005 | 1 bytes  | Texture height                                                        |
-| 0x00000006 | 2 bytes  | Texture Index (can be used to swap textures)                          |
+| 0x00000006 | 2 bytes  | Texture Index (can be used to swap textures in the same file)         |
 
 
 ## Sprite information structure
