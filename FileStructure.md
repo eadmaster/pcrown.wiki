@@ -7,7 +7,7 @@
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | `0*.EVN`       | Events files containing dialogues and some game logic. Event files are read from disk during the "LOADING" screens, so when using a savestate you may be loading an older version. Use the [ingame Debug Mode](https://github.com/eadmaster/pcrown/wiki/Extras#cheats) to easily test these.  |
 | `*.CHR`        | Sprite texture data. Goes with `*.PAK` of the same base name. Also used to store the [doorway signs](https://github.com/eadmaster/pcrown/issues/5).  |
-| `*.PAK`        | Sprite Pack. See [PAK Format](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat). Hacked only to [resize the doorway signs](https://github.com/eadmaster/pcrown/issues/102). |
+| `*.PAK`        | Sprite Pack. See [PAK Format](https://github.com/eadmaster/pcrown/wiki/PAKFormat). Hacked only to [resize the doorway signs](https://github.com/eadmaster/pcrown/issues/102). |
 | `*.PCM`        | A symlink to a cd audio track. The LBA in the cd's file table for the file must match the actual location on the disc or it won't play. |
 | `*.PRG`        | Program binary(SH2). Most of them handle some NPC behavior or enemy AI.                                                                 |
 | `*.CHB`        | 8x8 4/8 BPP Tile data. Used for VDP2 backgrounds.                                                                                       |
