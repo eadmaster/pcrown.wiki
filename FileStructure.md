@@ -7,7 +7,7 @@
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 | `0*.EVN`       | Events files containing dialogues and some game logic. Event files are read from disk during the "LOADING" screens, so when using a savestate you may be loading an older version. Use the [ingame Debug Mode](https://github.com/eadmaster/pcrown/wiki/Extras#cheats) to easily test these.  |
 | `*.CHR`        | Sprite texture data. Goes with `*.PAK` of the same base name. Also used to store the [doorway signs](https://github.com/eadmaster/pcrown/issues/5).  |
-| `*.PAK`        | Sprite Pack. See [PAK Format](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat). Hacked to [resize the doorway signs](https://github.com/eadmaster/pcrown/issues/102). |
+| `*.PAK`        | Sprite Pack. See [PAK Format](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat). Hacked only to [resize the doorway signs](https://github.com/eadmaster/pcrown/issues/102). |
 | `*.PCM`        | A symlink to a cd audio track. The LBA in the cd's file table for the file must match the actual location on the disc or it won't play. |
 | `*.PRG`        | Program binary(SH2). Most of them handle some NPC behavior or enemy AI.                                                                 |
 | `*.CHB`        | 8x8 4/8 BPP Tile data. Used for VDP2 backgrounds.                                                                                       |
@@ -34,20 +34,17 @@
 | `002_*.EVN`, `VD1T.*` | Valenadine Town |
 | `004_*.EVN`, `NB1T.*` | Nutsbill |
 | `012_*.EVN`, `GB1T.*` | Goblin Market |
-| `015_*.EVN`, `DR1T.*` | Dorangora |
-| `020_*.EVN`, `SM1T.*  | Cemeteryth |
-| `026_*.EVN`, `LL1T.*` | Lowgrove |
+| `015_*.EVN`, `DR1T.*`, `156_*.EVN` (Proserpina) | Dorangora |
+| `020_*.EVN`, `SM1T.*`, `160_*.EVN` (Proserpina)  | Cemeteryth |
+| `026_*.EVN`, `LL1T.*`, `166_*.EVN` (Proserpina) | Lowgrove |
 | `031_*.EVN`, `AT1T.*` | Amberstep |
 | `039_*.EVN`, `RL1T.*` | Leeland  |
-| `041_*.EVN`, `043_*.EVN`, `045_*.EVN`, `KD?T.*`, `KDV?.*`, `YA1C.*` | Cadho Badho |
+| `041_*.EVN`, `043_*.EVN`, `045_*.EVN`, `KD?T.*`, `KDV?.*`, `YA1C.*`, `171_*.EVN` (Proserpina) | Cadho Badho |
 | `055_*.EVN`, `DC1T.*` | Dwarf Land |
 | `061_*.EVN`, `NE1T.*` | Knelt |
 | `074_*.EVN`, `SG1T.*` | Sagon |
+| `079_*.EVN`, `VG11.*` | Volga Castle |
 | `081_*.EVN`, `VG1T.*` | Volga Town |
-| `156_*.EVN` | Dorangora (Proserpina) |
-| `160_*.EVN` | Cemeterith (Proserpina) |
-| `166_*.EVN` | Lowgrove (Proserpina) |
-| `171_*.EVN` | Cadho Badho (Proserpina) |
 | `SDDRVS.TSK`   | Sound Driver(68K code) |
 | `SOUNDDAT.BIN` | More sound data. Sound DSP Program, sound sequence data for a few sequenced songs and sequence data for sound effects. |
 
