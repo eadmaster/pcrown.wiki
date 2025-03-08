@@ -6,7 +6,7 @@
 
 These files contain textures, sprite, and scene information. All data is stored in big endian byte bordering unless otherwise noted.
 
-The latest PAK file is loaded in RAM at address 0x272000.
+The latest PAK file is loaded in RAM at address **0x272000**.
 
 ## Header
 
@@ -38,7 +38,7 @@ The latest PAK file is loaded in RAM at address 0x272000.
 
 | Offset     | Size     | Notes                                                                 |
 |------------|----------|-----------------------------------------------------------------------|
-| 0x00000000 | 4 bytes  | Address (overwritten with the actual CHR offset when loaded in RAM). Due to DMA transfers these addresses are padded to a multiple of 0x20 = 32. |
+| 0x00000000 | 4 bytes  | Address. Overwritten with the actual CHR offset when loaded in RAM. Due to DMA transfers this address is padded to a multiple of 0x20 = 32. |
 | 0x00000004 | 1 bytes  | Texture width                                                         |
 | 0x00000005 | 1 bytes  | Texture height                                                        |
 | 0x00000006 | 2 bytes  | Texture Index (can be used to swap textures in the same file)         |
