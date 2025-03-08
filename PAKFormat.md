@@ -1,0 +1,52 @@
+[Page derived from here](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat)
+
+# PAK File Format
+
+## Introduction
+
+These files contain textures, sprite, and scene information. All data is stored in big endian byte bordering unless otherwise noted.
+
+The latest PAK file is loaded in RAM at address 0x272000.
+
+## Header
+
+| Offset     | Size     | Notes                                                                 |
+|------------|----------|-----------------------------------------------------------------------|
+| 0x00000000 | 4 bytes  | ID ascii string for file. Is either "unkn" or "OVER"                  |
+| 0x00000004 | 4 bytes  | File Size                                                             |
+| 0x00000008 | 4 bytes  | Offset to texture information structure                               |
+| 0x0000000C | 4 bytes  | Offset to sprite information structure                                |
+| 0x00000010 | 4 bytes  | Offset to sprite group information structure                          |
+| 0x00000014 | 4 bytes  | Offset to unknown structure                                           |
+| 0x00000018 | 4 bytes  | Offset to unknown structure                                           |
+| 0x0000001C | 4 bytes  | Unknown data                                                          |
+| 0x00000020 | 2 bytes  | Number of textures                                                    |
+| 0x00000022 | 2 bytes  | Number of sprite groups                                               |
+| 0x00000024 | 2 bytes  | Unknown data. Number of entries for data pointed to by offset 0x14?   |
+| 0x00000026 | 2 bytes  | Number of entries for data pointed to by offset 0x18                  |
+| 0x00000028 | 2 bytes  | Number of entries for data pointed to by offset 0x2C                  |
+| 0x0000002A | 2 bytes  | Number of entries for data pointed to by offset 0x30? + 2?            |
+| 0x0000002C | 4 bytes  | Offset to unknown data. Structure of 4 bytes per entry                |
+| 0x00000030 | 4 bytes  | Offset to unknown data. Appears to be structure of 4? bytes per entry |
+| 0x00000030 | 4 bytes  |                                                                       |
+| 0x00000034 | 12 bytes | Always 0xFFFFFFFF000000000001000F                                     |
+
+
+## Texture information structure
+
+8-byte struct records which contains the texture dimensions and are used to compute the offsets for the CHR files.
+
+| Offset     | Size     | Notes                                                                 |
+|------------|----------|-----------------------------------------------------------------------|
+| 0x00000000 | 4 bytes  | Address (overwritten with the actual CHR offset when loaded in RAM)   |
+| 0x00000004 | 1 bytes  | Texture width                                                         |
+| 0x00000005 | 1 bytes  | Texture height                                                        |
+| 0x00000006 | 2 bytes  | Texture Index (can be used to swap textures)                          |
+
+
+## Sprite information structure
+
+12-byte struct records which contains the relative texture rendering coords.
+
+
+WIP
