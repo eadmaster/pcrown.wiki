@@ -50,7 +50,7 @@ Playtesting and reporting bugs can also be useful.
 
 ## Who is the translator of the script?
 
-Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were done by me and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
+Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
 > [!TIP]
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
@@ -111,7 +111,7 @@ Maybe you missed some required step. Check out [some game guide](https://github.
 |------|----------|---------------------|---------|
 | **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
 | **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
-| **LT/Lite** (WIP) | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who like to figure things out by themselves with no hand-holding | [issue](https://github.com/eadmaster/pcrown/issues/100) |
+| **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who like to figure things out by themselves with no hand-holding | [issue](https://github.com/eadmaster/pcrown/issues/100) |
 
 > [!NOTE]
 > All versions share the same exact font and script.
