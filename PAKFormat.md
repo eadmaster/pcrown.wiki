@@ -51,6 +51,6 @@ The latest PAK file is loaded in RAM at address **0x272000**.
 | Relative Offset | Size     | Notes                                                                 |
 |------------|----------|-----------------------------------------------------------------------|
 | 0x00000000 | 2 bytes  | Index. Reference to a single Texture information struct in the previous section (0-indexed) |
-| 0x00000002 | 8 bytes  | Coordinates. Serialized like this `XXYYXXYYXXYYXXYY`, from the top-left corner in clockwise order |
-| 0x0000000A | 4 bytes  | Origin-crossing flags?      |
+| 0x00000002 | 8 bytes  | Relative coordinates. Serialized like this `XXYYXXYYXXYYXXYY`, from the top-left corner in clockwise order. Some values can be negative depending on the following flags. |
+| 0x0000000A | 2 bytes  | Origin-crossing flags?      |
 
