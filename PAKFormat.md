@@ -39,8 +39,8 @@ The latest PAK file is loaded in RAM at address **0x272000**.
 | Relative Offset | Size     | Notes                                                                 |
 |------------|----------|-----------------------------------------------------------------------|
 | 0x00000000 | 4 bytes  | Address. Overwritten with the actual CHR offset when loaded in RAM. Due to DMA transfers this address is padded to a multiple of 0x20 = 32 bytes. |
-| 0x00000004 | 1 bytes  | Texture width (must be a multiple of 8)                              |
-| 0x00000005 | 1 bytes  | Texture height                                                        |
+| 0x00000004 | 1 byte  | Texture width (must be a multiple of 8)                              |
+| 0x00000005 | 1 byte  | Texture height                                                        |
 | 0x00000006 | 2 bytes  | Texture Index (can be used to swap textures in the same file)         |
 
 
@@ -48,5 +48,9 @@ The latest PAK file is loaded in RAM at address **0x272000**.
 
 12-byte records containing the relative texture rendering coords.
 
+| Relative Offset | Size     | Notes                                                                 |
+|------------|----------|-----------------------------------------------------------------------|
+| 0x00000000 | 2 bytes  | Index. Reference to a single Texture information struct in the previous section (0-indexed) |
+| 0x00000002 | 8 bytes  | Coordinates. Serialized like this `XXYYXXYYXXYYXXYY`, from the top-left corner in clockwise order |
+| 0x0000000A | 4 bytes  | Origin-crossing flags?      |
 
-WIP
