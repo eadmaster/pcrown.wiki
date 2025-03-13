@@ -83,19 +83,11 @@ Various possible reasons:
  - **Mednafen** saves by default have an hash of the CD data track in their filename (e.g. `Princess Crown (Japan) (1M) (English).6f4c17d6ed5d80bec7f55dcb742520be.bkr`). You may need to rename the old save to match the new hash after a patch update.
  - Loading an **old savestate** can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
 
-General tips:
-
 > [!TIP]
-> Always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.).
-
-> [!TIP]
-> Do not backup the save **while** the emulator is running. 
-
-> [!TIP]
-> Use the **last modification date** to identify the correct save file to backup.
-
-> [!TIP]
-> For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+>  - Always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.).
+>  - Do not backup the save **while** the emulator is running. 
+>  - Use the **last modification date** to identify the correct save file to backup.
+>  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
 ## I'm lost, I don't know how to proceed in the game
