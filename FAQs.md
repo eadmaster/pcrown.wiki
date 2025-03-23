@@ -24,21 +24,12 @@ Obvious script errors/typos can also be fixed easily when reported.
 Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
 
 
-## When v1.0?
-
-There is no guarantee this will be finished by me. Even if i discontinue working on this for a long time, being a GPL-licensed project, anyone is free to pick up from were i left and make their own improvements, no need to ask for permission.
-
-See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
-
-
 ## Should I wait for v1.0 to play the game?
 
 It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
 If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
 
-Also keep in mind that version numbers are a bit arbitrary, and things like this _can_ happen:
-
-![programmerhumor-io-programming-memes-1abb8400b7c8da7-1024x492-40](https://github.com/user-attachments/assets/40d0b624-bdbf-441c-8fd8-2d82366ff8a7)
+See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
 
 
 ## I want to help, but i have no coding and hacking skills
@@ -50,7 +41,7 @@ Playtesting and reporting bugs can also be useful.
 
 ## Who is the translator of the script?
 
-Current script is still based on the old 2014 SamIAm translation. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
+Current script is still based on the old 2014 SamIAm translation draft. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
 > [!TIP]
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
