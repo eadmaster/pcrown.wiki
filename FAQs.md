@@ -1,4 +1,15 @@
 
+## Which patch build should I pick?  :man_shrugging: 
+
+| Name | Featuring | Reccomended for... | Preview |
+|------|----------|---------------------|---------|
+| **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
+| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
+| **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
+
+> [!NOTE]
+> All versions share the same exact font and script.
+
 
 ## Use a VWF (Variable Width Font)?
 
@@ -12,14 +23,14 @@ Not planned, feel free to fork the project and start working on it if you want.
 Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
 
 
-## Found a bug?
+## Found a bug? :bug:
 
 Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug) and you are using the latest release.
 
 Obvious script errors/typos can also be fixed easily when reported.
 
 
-## When next release? 
+## When next release?  :pray:
 
 Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
 
@@ -32,7 +43,7 @@ If are willing to compromise a bit, you may enjoy the game as it is today with a
 See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
 
 
-## I want to help, but i have no coding and hacking skills
+## I want to help, but i have no coding and hacking skills  :handshake:
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
 
@@ -47,7 +58,7 @@ Current script is still based on the old 2014 SamIAm translation draft. Some mis
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
 
-## How do i convert the patched iso/bin to another format?
+## How do i convert the patched iso/bin to another format?  :arrows_counterclockwise:
 
 use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
@@ -56,7 +67,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
  - Bin->Iso: you can also use a [tool like this](https://www.ps2-home.com/forum/viewtopic.php?t=548).
 
 
-## The game freezes at point X
+## The game freezes at point X  :cold_face:
 
 - make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) ([check on the title screen](https://github.com/eadmaster/pcrown/issues/96#issuecomment-2645979565)).
 
@@ -67,7 +78,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 - if everything fails, use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 
 
-## I lost my game progress!
+## I lost my game progress!  :scream: 
 
 Various possible reasons:
 
@@ -81,20 +92,10 @@ Various possible reasons:
 >  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
-## I'm lost, I don't know how to proceed in the game
+## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes: :confounded:
 
 Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
 
 [This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
 
-## Which patch build should I pick?
-
-| Name | Featuring | Reccomended for... | Preview |
-|------|----------|---------------------|---------|
-| **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
-| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
-| **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
-
-> [!NOTE]
-> All versions share the same exact font and script.
