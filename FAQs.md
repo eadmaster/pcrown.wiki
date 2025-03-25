@@ -11,7 +11,7 @@
 > All versions share the same exact font and script.
 
 
-## Use a VWF (Variable Width Font)?
+## Use a VWF (Variable Width Font)?  🔤
 
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
 
@@ -50,7 +50,7 @@ Ask some of your friends with these skills to take a look at the [open issues](h
 Playtesting and reporting bugs can also be useful.
 
 
-## Who is the translator of the script?
+## Who is the translator of the script?  :writing_hand: 
 
 Current script is still based on the old 2014 SamIAm translation draft. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
@@ -92,7 +92,7 @@ Various possible reasons:
 >  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
-## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes: :confounded:
+## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes:
 
 Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
 
