@@ -4,14 +4,14 @@
 - [Sega Retro page with official art, cover, manual, and more](https://segaretro.org/Princess_Crown)
 - [PSP Extra Booklet](https://archive.org/details/princess-crown-extra-booklet)
 - [Fanart](https://www.zerochan.net/Princess+Crown)
-
+- [The Cutting Room Floor page with removed and hidden content](https://tcrf.net/Princess_Crown_(Saturn))
 
 # Guides and FAQs
 
  - [Anoop's Princess Crown Translation](http://web.archive.org/web/20080420090252/http://www.andriasang.com/princesscrown/index.html) ([mirror](https://archive.org/details/orig-translation-princess-crown-eng))
  - [GameFAQs page](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs)
  - [Hardcore Gaming 101 page](http://www.hardcoregaming101.net/princess-crown/)
- - [Namuwiki page (Kor translated)](https://en.namu.wiki/w/%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4%20%ED%81%AC%EB%9D%BC%EC%9A%B4)
+ - [Namuwiki page (Kor->Eng)](https://en.namu.wiki/w/%ED%94%84%EB%A6%B0%EC%84%B8%EC%8A%A4%20%ED%81%AC%EB%9D%BC%EC%9A%B4)
  - [unofficial strategy guide (Jap)](http://princesscrown.riroa.com/)
  - [Official Guidebook (Jap)](https://archive.org/details/Princess_Crown_Adventure_Guidebook/)
 
