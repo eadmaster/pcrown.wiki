@@ -11,16 +11,38 @@
 > All versions share the same exact font and script.
 
 
-## Use a VWF (Variable Width Font)?  🔤
+## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes:
 
-Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
+Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
+
+[This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
 
-## PSP port?
 
-Not planned, feel free to fork the project and start working on it if you want.
+## I lost my game progress!  :scream: 
 
-Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
+Various possible reasons:
+
+ - **Mednafen** saves by default have an hash of the CD data track in their filename (e.g. `Princess Crown (Japan) (1M) (English).6f4c17d6ed5d80bec7f55dcb742520be.bkr`). You may need to rename the old save to match the new hash after a patch update.
+ - Loading an **old savestate** can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
+
+> [!TIP]
+>  - Always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.).
+>  - Do not backup the save **while** the emulator is running. 
+>  - Use the **last modification date** to identify the correct save file to backup.
+>  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
+
+
+## The game freezes at point X  :cold_face:
+
+- make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) ([check on the title screen](https://github.com/eadmaster/pcrown/issues/96#issuecomment-2645979565)).
+
+- if using an emulator, try restarting and proceed **without using any savestate**.
+
+- if using cheats, try disabling all of them and restart the emulator.
+
+- if everything fails, use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
+
 
 
 ## Found a bug? :bug:
@@ -67,35 +89,15 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
  - Bin->Iso: you can also use a [tool like this](https://www.ps2-home.com/forum/viewtopic.php?t=548).
 
 
-## The game freezes at point X  :cold_face:
 
-- make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) ([check on the title screen](https://github.com/eadmaster/pcrown/issues/96#issuecomment-2645979565)).
+## PSP port?
 
-- if using an emulator, try restarting and proceed **without using any savestate**.
+Not planned, feel free to fork the project and start working on it if you want.
 
-- if using cheats, try disabling all of them and restart the emulator.
-
-- if everything fails, use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
+Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
 
 
-## I lost my game progress!  :scream: 
 
-Various possible reasons:
+## Use a VWF (Variable Width Font)?  🔤
 
- - **Mednafen** saves by default have an hash of the CD data track in their filename (e.g. `Princess Crown (Japan) (1M) (English).6f4c17d6ed5d80bec7f55dcb742520be.bkr`). You may need to rename the old save to match the new hash after a patch update.
- - Loading an **old savestate** can also be a reason, since the default behaviour of most emulators is to restore the old save data along with the state, to avoid inconsistencies. In Retroarch this is controlled via [this setting](https://github.com/libretro/RetroArch/blob/936328e637c4abe275a6da6d50545f40a30f27d7/retroarch.cfg#L1000-L1002).
-
-> [!TIP]
->  - Always do a **manual** backup of your latest save **after** each gaming session in a **separate** location (e.g. USB pendrive, cloud storage, etc.).
->  - Do not backup the save **while** the emulator is running. 
->  - Use the **last modification date** to identify the correct save file to backup.
->  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
-
-
-## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes:
-
-Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
-
-[This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
-
-
+Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
