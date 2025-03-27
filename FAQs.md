@@ -1,5 +1,5 @@
 
-## Which patch build should I pick?  :man_shrugging: 
+## Which patch build should I pick?  🤷‍♂️
 
 | Name | Featuring | Reccomended for... | Preview |
 |------|----------|---------------------|---------|
@@ -11,7 +11,7 @@
 > All versions share the same exact font and script.
 
 
-## I'm lost, I don't know how to proceed in the game  :face_with_spiral_eyes:
+## I'm lost, I don't know how to proceed in the game  😵‍💫
 
 Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
 
@@ -19,7 +19,7 @@ Maybe you missed some required step. Check out [some game guide](https://github.
 
 
 
-## I lost my game progress!  :scream: 
+## I lost my game progress! 😱
 
 Various possible reasons:
 
@@ -33,7 +33,7 @@ Various possible reasons:
 >  - For some emulators like SSF and Yabause you may need to use [this tool](https://github.com/hitomi2500/ss-save-parser) to export the actual save.
 
 
-## The game freezes at point X  :cold_face:
+## The game freezes at point X  🥶
 
 - make sure you are running the [latest version](https://github.com/eadmaster/pcrown/releases) ([check on the title screen](https://github.com/eadmaster/pcrown/issues/96#issuecomment-2645979565)).
 
@@ -45,19 +45,19 @@ Various possible reasons:
 
 
 
-## Found a bug? :bug:
+## Found a bug? 🐛
 
 Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug) and you are using the latest release.
 
 Obvious script errors/typos can also be fixed easily when reported.
 
 
-## When next release?  :pray:
+## When next release?  🙏
 
 Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
 
 
-## Should I wait for v1.0 to play the game?  :hourglass: 
+## Should I wait for v1.0 to play the game?  ⌛
 
 It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
 If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
@@ -65,14 +65,14 @@ If are willing to compromise a bit, you may enjoy the game as it is today with a
 See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
 
 
-## I want to help, but i have no coding and hacking skills  :handshake:
+## I want to help, but i have no coding and hacking skills  🤝
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
 
 Playtesting and reporting bugs can also be useful.
 
 
-## Who is the translator of the script?  :writing_hand: 
+## Who is the translator of the script?  ✍️
 
 Current script is still based on the old 2014 SamIAm translation draft. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
@@ -80,7 +80,7 @@ Current script is still based on the old 2014 SamIAm translation draft. Some mis
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
 
-## How do i convert the patched bin to another format?  :arrows_counterclockwise:
+## How do i convert the patched bin to another format?  🔄
 
 use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
