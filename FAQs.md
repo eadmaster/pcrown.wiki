@@ -57,7 +57,7 @@ Obvious script errors/typos can also be fixed easily when reported.
 Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
 
 
-## Should I wait for v1.0 to play the game?
+## Should I wait for v1.0 to play the game?  :hourglass: 
 
 It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
 If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
@@ -80,7 +80,7 @@ Current script is still based on the old 2014 SamIAm translation draft. Some mis
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
 
-## How do i convert the patched iso/bin to another format?  :arrows_counterclockwise:
+## How do i convert the patched bin to another format?  :arrows_counterclockwise:
 
 use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
