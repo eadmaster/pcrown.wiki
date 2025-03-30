@@ -4,7 +4,7 @@
 | Name | Featuring | Reccomended for... | Preview |
 |------|----------|---------------------|---------|
 | **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
-| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
+| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements not present in the original game. May have extra glitches.  | Players who want the best possible experience, regardless of faithfulness to the original material. May need manual cropping on a 4:3 CRT TV. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
 | **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
 
 > [!NOTE]
