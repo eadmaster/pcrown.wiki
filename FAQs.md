@@ -18,7 +18,6 @@ Maybe you missed some required step. Check out [some game guide](https://github.
 [This one](https://gamefaqs.gamespot.com/saturn/574569-princess-crown/faqs/43259) is the most complete i know for the 1st scenario.
 
 
-
 ## I lost my game progress! 😱
 
 Various possible reasons:
@@ -44,7 +43,6 @@ Various possible reasons:
 - if everything fails, use the original Japanese version to pass that point, then save at the nearest Inn, and switch back to the English version.
 
 
-
 ## Found a bug? 🐛
 
 Please report **game-breaking bugs** (like soft-locks) while providing a savegame and instructions to reproduce. Make sure the bug wasn't [reported already](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue+label%3Abug) and you are using the latest release.
@@ -55,14 +53,6 @@ Obvious script errors/typos can also be fixed easily when reported.
 ## When next release?  🙏
 
 Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
-
-
-## Should I wait for v1.0 to play the game?  ⌛
-
-It depends on your expectations and patience. If you want a playthrough with no sight of a kanji or glitch you'll definitively have to wait (a lot).
-If are willing to compromise a bit, you may enjoy the game as it is today with a few caveats here and there.
-
-See also the [S-curve in Project Management](https://www.project.co/s-curve-in-project-management/)
 
 
 ## I want to help, but i have no coding and hacking skills  🤝
@@ -89,13 +79,11 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
  - Bin->Iso: you can also use a [tool like this](https://www.ps2-home.com/forum/viewtopic.php?t=548).
 
 
-
 ## PSP port?
 
 Not planned, feel free to fork the project and start working on it if you want.
 
 Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
-
 
 
 ## Use a VWF (Variable Width Font)?  🔤
