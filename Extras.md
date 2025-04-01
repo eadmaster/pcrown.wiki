@@ -2,7 +2,7 @@
 # Goodies  🍬
 
 - [Sega Retro page with official art, cover, manual, and more](https://segaretro.org/Princess_Crown)
-  - [Translated game manual (WIP)](https://archive.org/details/sat_princesscrown_manual_j_translated)
+  - [Translated game manual (WIP)](https://archive.org/details/sat_princesscrown_manual_j_translated/mode/1up)
 - [PSP Extra Booklet](https://archive.org/details/princess-crown-extra-booklet)
 - [Fanart](https://www.zerochan.net/Princess+Crown)
 - [The Cutting Room Floor page (removed and hidden content)](https://tcrf.net/Princess_Crown_(Saturn))
