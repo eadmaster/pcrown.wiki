@@ -50,11 +50,6 @@ Please report **game-breaking bugs** (like soft-locks) while providing a savegam
 Obvious script errors/typos can also be fixed easily when reported.
 
 
-## When next release?  🙏
-
-Upcoming releases timing depends on my free time and incoming contributions, so don't expect any regular release schedule.
-
-
 ## I want to help, but i have no coding and hacking skills  🤝
 
 Ask some of your friends with these skills to take a look at the [open issues](https://github.com/eadmaster/pcrown/issues?q=is%3Aissue%20label%3A%22help%20wanted%22%20) and reach out if they can help.
@@ -89,3 +84,13 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 ## Use a VWF (Variable Width Font)?  🔤
 
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
+
+
+## How can i get notified for new releases? 🚀
+
+Several options:
+
+ - After signing in with your GitHub account, click the "Watch" button, then select "Custom" -> "Releases" ([guide](https://blog.rtwilson.com/how-to-subscribe-to-releases-on-github/))
+ - Subscribe to [this atom feed](https://github.com/eadmaster/pcrown/releases.atom).
+ - Use an external service like [GitPunch](https://gitpunch.com/) (less reliable)
+ - Join [this discord server](https://discord.gg/CPCpEwyhjf), where there is a dedicated channel with GitHub updates.
