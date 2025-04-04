@@ -93,4 +93,4 @@ Several options:
  - After signing in with your GitHub account, click the "Watch" button, then select "Custom" -> "Releases" ([guide](https://blog.rtwilson.com/how-to-subscribe-to-releases-on-github/))
  - Subscribe to [this atom feed](https://github.com/eadmaster/pcrown/releases.atom).
  - Use an external service like [GitPunch](https://gitpunch.com/) (less reliable)
- - Join [this discord server](https://discord.gg/CPCpEwyhjf), where there is a dedicated channel with GitHub updates.
+ - Join [this Discord server](https://discord.gg/CPCpEwyhjf), where there is a dedicated channel with GitHub updates.
