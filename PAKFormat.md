@@ -54,3 +54,8 @@ The latest PAK file is loaded in RAM at address **0x272000**.
 | 0x00000002 | 8 bytes  | Relative coordinates. Serialized like this `XXYYXXYYXXYYXXYY`, from the top-left corner in clockwise order. Some values can be negative depending on the following flags. |
 | 0x0000000A | 2 bytes  | Origin-crossing flags?      |
 
+
+## Related
+
+ - [PAK files parser script](https://github.com/eadmaster/pcrown/blob/master/src/buildcd/_pak_parser.py)
+ - [doorway signs reframing issue](https://github.com/eadmaster/pcrown/issues/102)
