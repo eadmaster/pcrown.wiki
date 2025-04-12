@@ -3,7 +3,7 @@
 
 | Name | Featuring | Reccomended for... | Preview |
 |------|----------|---------------------|---------|
-| **Normal/base/vanilla** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
+| **Normal/base/vanilla/stock** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
 | **EX** | Same as the Normal version + increased resolution, transparency and other enhancements. Minor gfx glitches during some cutscenes due to the resolution hack.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
 | **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
 
@@ -93,4 +93,3 @@ Several options:
  - After signing in with your GitHub account, click the "Watch" button, then select "Custom" -> "Releases" ([guide](https://blog.rtwilson.com/how-to-subscribe-to-releases-on-github/))
  - Subscribe to [this atom feed](https://github.com/eadmaster/pcrown/releases.atom) (no account required).
  - Use an external service like [GitPunch](https://gitpunch.com/) (less reliable)
- - Join [this Discord server](https://discord.gg/CPCpEwyhjf), where there is a dedicated channel with GitHub updates.
