@@ -86,6 +86,20 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
 
 
+## Is it compatible with ...?  🕹
+
+- emulators: yes
+	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe)
+	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)
+	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes
+	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
+
+- real hardware: yes
+	- fully tested on Terraonion MODE
+	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
+	- still untested with other ODEs
+
+
 ## How can i get notified for new releases? 🚀
 
 Several options:
