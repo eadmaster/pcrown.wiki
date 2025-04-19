@@ -97,7 +97,6 @@ Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/is
 - real hardware: yes
 	- fully tested on Terraonion MODE
 	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
-	- still untested with other ODEs
 
 
 ## How can i get notified for new releases? 🚀
