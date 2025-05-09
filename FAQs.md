@@ -3,12 +3,28 @@
 
 | Name | Featuring | Reccomended for... | Preview |
 |------|----------|---------------------|---------|
-| **Normal/base/vanilla/stock** | Extended items descriptions and basic QoL enhancements | First time players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
+| **Normal/base/vanilla/stock** | Extended items descriptions and basic QoL enhancements | First time players. 4:3 CRT players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
 | **EX** | Same as the Normal version + increased resolution, transparency and other enhancements. Minor gfx glitches during some cutscenes due to the resolution hack.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
 | **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
 
 > [!NOTE]
 > All versions share the same exact font and script.
+
+
+## Is it compatible with ...?  🕹
+
+- emulators: yes
+	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe)
+	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)
+	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes
+	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
+
+- real hardware: yes
+	- fully tested on Terraonion MODE
+	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
+
+> [!NOTE]
+> Compatibility is the same for all builds (vanilla, EX, etc.).
 
 
 ## I'm lost, I don't know how to proceed in the game  😵‍💫
@@ -84,19 +100,6 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 ## Use a VWF (Variable Width Font)?  🔤
 
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
-
-
-## Is it compatible with ...?  🕹
-
-- emulators: yes
-	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe)
-	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)
-	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes
-	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
-
-- real hardware: yes
-	- fully tested on Terraonion MODE
-	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
 
 
 ## How can i get notified for new releases? 🚀
