@@ -4,7 +4,7 @@
 | Name | Featuring | Reccomended for... | Preview |
 |------|----------|---------------------|---------|
 | **Normal/base/vanilla/stock** | Extended items descriptions and basic QoL enhancements | First time players. 4:3 CRT players. | [Main readme](https://github.com/eadmaster/pcrown/blob/master/readme.md#preview) |
-| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements. Minor gfx glitches during some cutscenes due to the resolution hack.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
+| **EX** | Same as the Normal version + increased resolution, transparency and other enhancements. [Minor gfx glitches](https://github.com/eadmaster/pcrown/issues?q=state%3Aopen%20label%3AEX-only) due to the resolution hack.  | Players who want the best possible experience, regardless of faithfulness to the original material. | [issue](https://github.com/eadmaster/pcrown/issues/18) |
 | **LT/Lite** | Literal items descriptions, no QoL additions. Most of the [Engrish](https://github.com/eadmaster/pcrown/issues/94) kept unchanged. | Experienced players who enjoy figuring things out on their own without hand-holding. | [issue](https://github.com/eadmaster/pcrown/issues/100) |
 
 > [!NOTE]
@@ -75,7 +75,7 @@ Playtesting and reporting bugs can also be useful.
 
 ## Who is the translator of the script?  ✍️
 
-Current script is still based on the old 2014 SamIAm translation draft. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
+Current script is based on the old 2014 SamIAm translation draft. Some missing lines were contributed by [MiYakuGaming](https://github.com/MiYakuGaming/). More changes were made by [eadmaster](https://github.com/eadmaster) and [Mentill](https://github.com/mentill) for the sake of consistency and readability.
 
 > [!TIP]
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
