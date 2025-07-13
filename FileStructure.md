@@ -5,7 +5,7 @@
 
 | Filename     | Description                                                                                                                             |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| `0*.EVN`       | Events files containing dialogues and some game logic. Event files are read from disk during the "LOADING" screens, so when using a savestate you may be loading an older version. Use the [ingame Debug Mode](https://github.com/eadmaster/pcrown/wiki/Extras#cheats) to easily test these.  |
+| `0*.EVN`       | Events files containing dialogues and some game logic. Event files are read from disk during the "LOADING" screens, so when using a savestate you may be loading an older version. Use the [ingame Debug Mode](https://github.com/eadmaster/pcrown/wiki/Extras#cheats) to easily test these. The current event file is loaded in RAM @ `0x29E000`  |
 | `*.CHR`        | Sprite texture data. Goes with `*.PAK` of the same base name. Also used to store the [doorway signs](https://github.com/eadmaster/pcrown/issues/5).  |
 | `*.PAK`        | Sprite Pack. See [PAK Format](https://github.com/eadmaster/pcrown/wiki/PAKFormat). Hacked only to [resize the doorway signs](https://github.com/eadmaster/pcrown/issues/102). |
 | `*.PCM`        | A symlink to a cd audio track. The LBA in the cd's file table for the file must match the actual location on the disc or it won't play. |
