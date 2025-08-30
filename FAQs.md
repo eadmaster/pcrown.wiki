@@ -81,7 +81,7 @@ Current script is based on the old 2014 SamIAm translation draft. Some missing l
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
 
 
-## Can i make a translation into another language/retranslate to English from scratch? 💬
+## Can I make a translation into another language/retranslate to English from scratch? 💬
 
 Sure, you can fork the repository and start working on it already, but keep in mind:
 
