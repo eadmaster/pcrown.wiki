@@ -13,13 +13,13 @@
 
 ## Is it compatible with ...?  🕹
 
-- emulators: yes
+- **Emulators: yes**
 	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe)
 	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)
 	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes. Savestates are buggy.
 	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
 
-- real hardware: yes
+- **Real hardware: yes**
 	- fully tested on Terraonion MODE
 	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
 
@@ -79,6 +79,15 @@ Current script is based on the old 2014 SamIAm translation draft. Some missing l
 
 > [!TIP]
 > you can view the [current translated script here](https://github.com/eadmaster/pcrown/tree/master/script/eng/events). You can also use the Github builtin search engine to look for specific words or lines. e.g. ["Larva"](https://github.com/search?q=repo%3Aeadmaster%2Fpcrown+larva&type=code)
+
+
+## Can i make a translation into another language/retranslate to English from scratch? 💬
+
+Sure, you can fork the repository and start working on it already, but keep in mind:
+
+ - derivative works must be shared under the [same license](https://github.com/eadmaster/pcrown/blob/master/LICENSE) (share-alike), and follow its terms (give credits and provide the source code with all the changes).
+ - i can provide some help kickstarting the project, but you are supposed to work independently after that.
+ - support for Latin letters with diacritics is currently missing in the font and the `eventpatcher`.
 
 
 ## How do i convert the patched bin to another format?  🔄
