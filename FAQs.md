@@ -85,9 +85,9 @@ Current script is based on the old 2014 SamIAm translation draft. Some missing l
 
 Sure, you can fork the repository and start working on it already, but keep in mind:
 
- - derivative works must be shared under the [same license](https://github.com/eadmaster/pcrown/blob/master/LICENSE) (share-alike), and follow its terms (give credits and provide the source code with all the changes).
- - i can provide some help kickstarting the project, but you are supposed to work independently after that.
- - support for Latin letters with diacritics is currently missing in the font and the `eventpatcher`.
+ - Derivative works must be shared under the [same license](https://github.com/eadmaster/pcrown/blob/master/LICENSE) (share-alike), and follow its terms (give credits and provide the source code with all the changes).
+ - I can provide some help kickstarting the project, but you are supposed to work independently after that.
+ - Support for Latin letters with diacritics is currently missing in the font and the `eventpatcher`.
 
 
 ## How do i convert the patched bin to another format?  🔄
