@@ -2,7 +2,7 @@
 # Goodies  🍬
 
 - [Sega Retro page with official art, cover, manual, and more](https://segaretro.org/Princess_Crown)
-  - [Translated game manual (WIP)](https://archive.org/details/sat_princesscrown_manual_j_translated/mode/1up)
+  - [Translated game manual](https://archive.org/details/sat_princesscrown_manual_j_translated/mode/1up)
 - [PSP Extra Booklet](https://archive.org/details/princess-crown-extra-booklet)
 - [Fanart](https://www.zerochan.net/Princess+Crown)
 - [The Cutting Room Floor page (removed and hidden content)](https://tcrf.net/Princess_Crown_(Saturn))
@@ -31,3 +31,8 @@
  - [Debug mode](https://tcrf.net/Princess_Crown_(Saturn)#Debug_Features)
 
 
+# Other fan translations 💬
+
+- 🇪🇸 [Spanish](https://github.com/ArielElLeon/Princess_Crown_Spanish)
+- 🇨🇳 [Chinese](https://segaxtreme.net/threads/chinese-translated-sega-saturn-games-pack.25158/)
+- 🇰🇷 [Korean](https://archive.org/details/ef_Saturn_Korean_Patch)
