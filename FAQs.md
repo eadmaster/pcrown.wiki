@@ -29,7 +29,7 @@
 
 ## Why there is no music in game? 🔇
 
- - Don't load the patched bin file directly, use [this cue file](https://raw.githubusercontent.com/eadmaster/pcrown/refs/heads/master/src/buildcd/Princess%20Crown%20(Japan)%20(1M)%20(English).cue) to load the game (right click the link->save in the same folder with the other bin files).
+ - Don't load the patched bin file directly, use [this cue file](https://raw.githubusercontent.com/eadmaster/pcrown/refs/heads/master/src/buildcd/Princess%20Crown%20(Japan)%20(1M)%20(English).cue) (right click the link->save in the same folder with the other bin files).
  - Some Yabause builds have issues loading cue files, switch to a Mednafen-based emulator like Retroarch or [BizHawk](https://tasvideos.org/Bizhawk).
 
 
