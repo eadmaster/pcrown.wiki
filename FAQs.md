@@ -27,6 +27,12 @@
 > Compatibility is the same for all builds (vanilla, EX, etc.).
 
 
+## Why there is no music in game? 🔇
+
+ - Don't load the patched bin file directly, use [this cue file](https://raw.githubusercontent.com/eadmaster/pcrown/refs/heads/master/src/buildcd/Princess%20Crown%20(Japan)%20(1M)%20(English).cue) to load the game (right click the link->save as in the same folder with the other bin files).
+ - Some Yabause builds have issues loading bin files, switch to a Mednafen-based emulator like Retroarch or [BizHawk](https://tasvideos.org/Bizhawk).
+
+
 ## I'm lost, I don't know how to proceed in the game  😵‍💫
 
 Maybe you missed some required step. Check out [some game guide](https://github.com/eadmaster/pcrown/wiki/Extras#guides-and-faqs) or [video playthrough](https://www.youtube.com/playlist?list=PLegyQtkE9qr1JUoUwOWMnm09M_1U5lvnA).
@@ -112,12 +118,3 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 ## Use a VWF (Variable Width Font)?  🔤
 
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
-
-
-## How can i get notified for new releases? 🚀
-
-Several options:
-
- - After signing in with your GitHub account, click the "Watch" button, then select "Custom" -> "Releases" ([guide](https://blog.rtwilson.com/how-to-subscribe-to-releases-on-github/))
- - Subscribe to [this atom feed](https://github.com/eadmaster/pcrown/releases.atom) (no account required).
- - Use an external service like [GitPunch](https://gitpunch.com/) (less reliable)
