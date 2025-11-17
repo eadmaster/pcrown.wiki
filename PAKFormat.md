@@ -1,4 +1,3 @@
-[Page derived from here](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat)
 
 # PAK File Format
 
@@ -55,7 +54,9 @@ The latest PAK file is loaded in RAM at address **0x272000**.
 | 0x0000000A | 2 bytes  | Origin-crossing flags?      |
 
 
-## Related
+## See also
 
  - [PAK files parser script](https://github.com/eadmaster/pcrown/blob/master/src/buildcd/_pak_parser.py)
  - [doorway signs reframing issue](https://github.com/eadmaster/pcrown/issues/102)
+ - [signs patching script](https://github.com/eadmaster/pcrown/blob/master/src/buildcd/_patch_signs.sh)
+ - [original page](https://web.archive.org/web/20200918203537/https://github.com/cyberwarriorx/pcrown/wiki/PAKFormat)
