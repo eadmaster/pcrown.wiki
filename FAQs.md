@@ -14,14 +14,14 @@
 ## Is it compatible with ...?  🕹
 
 - **Emulators: yes**
-	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe)
-	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)
-	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes. Savestates are buggy.
+	- fully tested on Mednafen v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe) ✔
+	- partially tested on Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/), no issues found ✔
+	- partially tested on Yaba Sanshiro v2.12.0, shows minor gfx glicthes. Savestates are buggy. ⚠
 	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
 
 - **Real hardware: yes**
-	- fully tested on Terraonion MODE
-	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273)
+	- fully tested on Terraonion MODE ✔
+	- may require a [custom config to work on Saroo](https://github.com/tpunix/SAROO/issues/273) ⚠
 
 > [!NOTE]
 > Compatibility is the same for all builds (vanilla, EX, etc.).
