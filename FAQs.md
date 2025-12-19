@@ -16,7 +16,7 @@
 - **Emulators:**
 	- fully tested on **Mednafen** v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe) ✅ 
 	- partially tested on **Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)**, no issues found ✅ 
-	- partially tested on **Yaba Sanshiro** v2.12.0, shows minor gfx glicthes. Savestates are buggy, CDDA loading . ⚠️
+	- partially tested on **Yaba Sanshiro** v2.12.0, shows minor gfx glicthes. Savestates are buggy. ⚠️
 	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
 
 - **Real hardware:**
