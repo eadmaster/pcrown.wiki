@@ -97,7 +97,7 @@ Sure, you can fork the repository and start working on it already, but keep in m
 
 > [!TIP]
 > - [Build instructions are here](https://github.com/eadmaster/pcrown/tree/master/src#how-to-build)
-> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
+> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub).
 
 
 ## How do i convert the patched bin to another format?  🔄
