@@ -96,7 +96,8 @@ Sure, you can fork the repository and start working on it already, but keep in m
  - Support for Latin letters with diacritics is currently missing in the font and the `eventpatcher`.
 
 > [!TIP]
-> As an easier alternative, you can try [my new overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
+> - [Build instructions are here](https://github.com/eadmaster/pcrown/tree/master/src#how-to-build)
+> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
 
 
 ## How do i convert the patched bin to another format?  🔄
