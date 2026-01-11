@@ -17,7 +17,6 @@
 	- fully tested on **Mednafen** v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe) ✅ 
 	- partially tested on **Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)**, no issues found ✅ 
 	- partially tested on **Yaba Sanshiro** v2.12.0, shows minor gfx glicthes. Savestates are buggy. ⚠️
-	- See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators)
 
 - **Real hardware:**
 	- fully tested on **Terraonion MODE** ✅ 
@@ -25,6 +24,9 @@
 
 > [!NOTE]
 > Compatibility is the same for all builds (vanilla, EX, etc.).
+
+> [!TIP]
+> See [this wiki page for more alternatives](https://emulation.gametechwiki.com/index.php/Sega_Saturn_emulators).
 
 
 ## Why there is no music in game? 🔇
@@ -93,11 +95,11 @@ Sure, you can fork the repository and start working on it already, but keep in m
 
  - Derivative works must be shared under the [same license](https://github.com/eadmaster/pcrown/blob/master/LICENSE) (share-alike), and follow its terms (give credits and provide the source code with all the changes).
  - I can provide some help kickstarting the project, but you are supposed to work independently after that.
- - Support for Latin letters with diacritics is currently missing in the font and the `eventpatcher`.
+ - Support for [Latin letters with diacritics](https://en.wikipedia.org/wiki/Category:Latin_letters_with_diacritics) is currently missing in the font and the `eventpatcher`.
 
 > [!TIP]
 > - [Build instructions are here](https://github.com/eadmaster/pcrown/tree/master/src#how-to-build)
-> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub).
+> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
 
 
 ## How do i convert the patched bin to another format?  🔄
@@ -119,3 +121,10 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 ## Use a VWF (Variable Width Font)?  🔤
 
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
+
+
+## RetroAchievements support?
+
+Currently supported in the [v1.1 release](https://github.com/eadmaster/pcrown/releases/tag/v1.1b2), requires the [Satakore version](http://redump.org/disc/34212/) as the base image.
+
+[Game page](https://retroachievements.org/game/14543)
