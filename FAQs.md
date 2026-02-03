@@ -15,9 +15,10 @@
 
 - **Emulators:**
 	- fully tested on **Mednafen** v1.32.1 + [Mednaffe frontend](https://github.com/AmatCoder/mednaffe) ✅ 
-	- partially tested on **Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)**, no issues found ✅ 
+		- partially tested on **Retroarch + [Bettle Saturn core](https://docs.libretro.com/library/beetle_saturn/)**, no issues found ✅ 
+		- partially tested on **[BizHawk](https://tasvideos.org/Bizhawk)**, no issues found ✅ 
 	- partially tested on **Yaba Sanshiro** v2.12.0, shows minor gfx glitches. Savestates are buggy. ⚠️
-	- partially tested on **[BizHawk](https://tasvideos.org/Bizhawk)**, no issues found ✅ 
+
 
 - **Real hardware:**
 	- fully tested on **Terraonion MODE** ✅ 
@@ -124,7 +125,7 @@ Also check my [initial investigation here](https://github.com/eadmaster/pcrown/i
 Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/issues/99).
 
 
-## RetroAchievements support?
+## RetroAchievements support? 🏆
 
 Currently supported in the [v1.1 release](https://github.com/eadmaster/pcrown/releases/tag/v1.1b2), requires the [Satakore version](http://redump.org/disc/34212/) as the base image.
 
