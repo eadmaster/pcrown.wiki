@@ -101,7 +101,10 @@ Sure, you can fork the repository and start working on it already, but keep in m
 
 > [!TIP]
 > - [Build instructions are here](https://github.com/eadmaster/pcrown/tree/master/src#how-to-build)
-> - As alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
+> - As an easier alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
+
+> [!TIP]
+> If you are not familiar with the GPL, take some time to read [its FAQs](https://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html) and the [Free Software phylosophy](https://www.gnu.org/philosophy/free-sw.html) it is based upon.
 
 
 ## How do i convert the patched bin to another format?  🔄
@@ -129,4 +132,4 @@ Not top priority, see the [related issue](https://github.com/eadmaster/pcrown/is
 
 Currently supported in the [v1.1 release](https://github.com/eadmaster/pcrown/releases/tag/v1.1b2), requires the [Satakore version](http://redump.org/disc/34212/) as the base image.
 
-[Game page](https://retroachievements.org/game/14543)
+[RetroAchievements page](https://retroachievements.org/game/14543)
