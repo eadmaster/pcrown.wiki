@@ -104,7 +104,7 @@ Sure, you can fork the repository and start working on it already, but keep in m
 > - As an easier alternative, you can try [this overlay script for emulators](https://github.com/eadmaster/pcrown/issues/111).
 
 > [!TIP]
-> If you are new to the GPL, take some time to read [its FAQs](https://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html) and the [Free Software phylosophy](https://www.gnu.org/philosophy/free-sw.html) it is based on.
+> If you are new to the GPL, take some time to read [its FAQs](https://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html) and the [Free Software philosophy](https://www.gnu.org/philosophy/free-sw.html) it is based on.
 
 
 ## How do i convert the patched bin to another format?  🔄
