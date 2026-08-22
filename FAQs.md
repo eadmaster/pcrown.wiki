@@ -97,7 +97,7 @@ Sure, you can fork the repository and start working on it already, but keep in m
 
  - Derivative works must be shared under the [same license](https://github.com/eadmaster/pcrown/blob/master/LICENSE) (share-alike), and follow its terms (give credits and provide the source code with all the changes). If you are new to the GPL, take some time to read [its FAQs](https://www.gnu.org/licenses/old-licenses/gpl-2.0-faq.html) and the [Free Software philosophy](https://www.gnu.org/philosophy/free-sw.html) it is based on.
  - I can provide some help kickstarting the project, but you are supposed to work independently after that.
- - Support for [Latin letters with diacritics](https://en.wikipedia.org/wiki/Category:Latin_letters_with_diacritics) is currently missing in the font and the `eventpatcher`.
+ - Some [Latin letters with diacritics](https://en.wikipedia.org/wiki/Category:Latin_letters_with_diacritics) are [supported via an alternative font](https://github.com/eadmaster/pcrown/issues/114).
 
 > [!TIP]
 > - [Build instructions are here](https://github.com/eadmaster/pcrown/tree/master/src#how-to-build)
