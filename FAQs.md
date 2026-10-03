@@ -115,7 +115,7 @@ use **[CDMage 1.02.1 (beta)](https://www.videohelp.com/software/CDMage)**:
 
 ## PSP port?
 
-Not planned, feel free to fork the project and start working on it if you want.
+Released by [Pale Abyss on October 2, 2026](https://paleabyss.nekoweb.org/).
 
 Also check my [initial investigation here](https://github.com/eadmaster/pcrown/issues/92).
 
